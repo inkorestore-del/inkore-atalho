@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Jt1M/Rq1NSZ6tx49gpfkBBMZh50hJ553bHTs0HMBHWI='; style-src 'sha256-/mdFGgjk5JTsJpKd2nuEpMaXM4aY/I6zyD8UBpkta4M='; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-6Q9xQMllv3dufs4VwYV7IwMGbd0W9lg/aPNLWJMiyvA='; style-src 'sha256-rtQxGBvo8qbyNjjn4FBjCx4+eDB74TdFcW7JY69Dy3w='; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,10 +13,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>html,body{margin:0;height:100%;background:#1a1130;color:#e9e0ff;font:16px system-ui,sans-serif}body{display:flex;align-items:center;justify-content:center;text-align:center}a{color:#c9b6ff}</style>
+<style>html,body{margin:0;min-height:100%;background:#1a1130;color:#e9e0ff;font:16px/1.45 system-ui,sans-serif}body{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px 16px;box-sizing:border-box}main{max-width:360px}img{width:120px;height:120px;border-radius:28px}h1{font-size:22px;margin:16px 0 8px}ol{text-align:left;padding-left:22px;margin:16px 0}li{margin:6px 0}a.btn{display:inline-block;margin-top:8px;padding:12px 22px;border-radius:12px;background:#7c5cd6;color:#fff;text-decoration:none;font-weight:600}</style>
 </head>
 <body>
-<p>Abrindo S.O INKORE…<br><br><a href="https://claude.ai/artifact/Kr8DLeFMyXtnCs3vauaFDr" rel="noopener noreferrer">Toque aqui se não abrir</a></p>
-<script>location.replace("https://claude.ai/artifact/Kr8DLeFMyXtnCs3vauaFDr");</script>
+<main>
+<img src="icon-512.png" alt="">
+<h1>S.O INKORE</h1>
+<p>Para ter este ícone na tela inicial:</p>
+<ol><li>Toque em <b>⋮</b> (canto superior direito do Chrome)</li><li>Toque em <b>Adicionar à tela inicial</b> ou <b>Instalar app</b></li><li>Confirme em <b>Instalar</b> / <b>Adicionar</b></li></ol>
+<a class="btn" href="https://claude.ai/artifact/Kr8DLeFMyXtnCs3vauaFDr" rel="noopener noreferrer">Abrir S.O INKORE agora</a>
+</main>
+<script>if(matchMedia('(display-mode: standalone)').matches||location.search==='?abrir=1')location.replace("https://claude.ai/artifact/Kr8DLeFMyXtnCs3vauaFDr");</script>
 </body>
 </html>

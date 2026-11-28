@@ -2,7 +2,7 @@
   "id": "./?app=vendas",
   "name": "INKORE Vendas",
   "short_name": "INKORE Vendas",
-  "start_url": "./",
+  "start_url": "./?abrir=1",
   "scope": "./",
   "display": "standalone",
   "background_color": "#1a1130",
